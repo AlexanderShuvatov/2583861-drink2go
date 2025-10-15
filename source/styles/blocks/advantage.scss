@@ -1,0 +1,77 @@
+.advantage {
+  position: relative;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 52px;
+    height: 56px;
+    margin: 0 auto 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 50px 56px;
+
+    @media (min-width: 768px) and (max-width: 1439px) {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    @media (min-width: 1440px) {
+      margin-bottom: 20px;
+    }
+  }
+
+  &--speed::before {
+    top: 4px;
+    background-image: url("../../icons/stack.svg#speed-icon");
+  }
+
+  &--fit::before {
+    left: 1px;
+    background-image: url("../../icons/stack.svg#fit-icon");
+  }
+
+  &--energy::before {
+    background-image: url("../../icons/stack.svg#energy-icon");
+  }
+
+  &--eco::before {
+    top: 4px;
+    background-image: url("../../icons/stack.svg#eco-icon");
+  }
+}
+
+.advantage__title {
+  margin: 0;
+  margin-bottom: 4px;
+  font-size: 18px;
+  line-height: 32px;
+  text-align: center;
+
+  @media (min-width: 768px) {
+    margin-bottom: 10px;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: left;
+  }
+
+  @media (min-width: 1440px) {
+    text-align: center;
+  }
+}
+
+.advantage__description {
+  margin: 0;
+  text-align: center;
+
+  @media (min-width: 768px) {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: left;
+  }
+
+  @media (min-width: 1440px) {
+    text-align: center;
+  }
+}

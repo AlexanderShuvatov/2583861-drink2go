@@ -1,7 +1,29 @@
 /* GLOBAL */
+@import "../vendor/nouislider/nouislider.min.css";
 @import "./common/variables.scss";
 @import "./common/global.scss";
 @import "./common/fonts.scss";
+@import "./common/visually-hidden.scss";
 
 /* BLOCKS */
+@import "./blocks/page.scss";
 @import "./blocks/header.scss";
+@import "./blocks/site-navigation.scss";
+@import "./blocks/user-navigation.scss";
+@import "./blocks/slider.scss";
+@import "./blocks/preview.scss";
+@import "./blocks/button.scss";
+@import "./blocks/advantages.scss";
+@import "./blocks/advantage.scss";
+@import "./blocks/catalog.scss";
+@import "./blocks/form.scss";
+@import "./blocks/sorting.scss";
+@import "./blocks/card.scss";
+@import "./blocks/pagination.scss";
+@import "./blocks/location.scss";
+@import "./blocks/footer.scss";
+@import "./blocks/socials.scss";
+@import "./blocks/shop-navigation.scss";
+@import "./blocks/media-navigation.scss";
+@import "./blocks/contacts.scss";
+@import "./blocks/copyrights.scss";

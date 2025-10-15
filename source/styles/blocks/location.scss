@@ -1,0 +1,14 @@
+.location__map {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+
+  @media (min-width: 768px) {
+    max-height: 480px;
+  }
+
+  @media (min-width: 1440px) {
+    max-height: 540px;
+  }
+}

@@ -1,0 +1,140 @@
+.footer__container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px 0 30px;
+
+  @media (max-width: 767px) {
+    min-width: 320px;
+    row-gap: 20px;
+  }
+
+  @media (min-width: 768px) {
+    gap: 30px 30px;
+    max-width: 728px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+
+  @media (min-width: 1440px) {
+    gap: 20px 30px;
+    max-width: 1360px;
+    padding: 40px;
+  }
+}
+
+.footer__wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 0 auto;
+
+  @media (max-width: 767px) {
+    width: 280px;
+  }
+
+  @media (min-width: 768px) {
+    width: 728px;
+  }
+
+  @media (min-width: 1440px) {
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 300px;
+    margin: 0;
+  }
+}
+
+.footer__logo {
+  display: block;
+
+  @media (min-width: 1440px) {
+    margin-bottom: 5px;
+  }
+
+  &:hover,
+  &:focus {
+    opacity: 0.7;
+  }
+
+  &:active {
+    opacity: 0.4;
+  }
+}
+
+.footer__title {
+  display: none;
+  margin: 0;
+  padding: 0;
+  max-width: 320px;
+  font-size: 14px;
+  line-height: 20px;
+
+  @media (min-width: 1440px) {
+    display: block;
+    margin-bottom: 50px;
+  }
+}
+
+.footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 160px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media (min-width: 768px) {
+    max-width: 480px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 280px;
+  }
+}
+
+.footer__navigation {
+  width: 100%;
+
+  @media (max-width: 767px) {
+    padding-top: 19px;
+    border-top: 1px solid #f0ebff;
+  }
+
+  @media (min-width: 768px) {
+    max-width: 223px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 317px;
+    padding: 9px 0 0;
+  }
+}
+
+.footer__contacts {
+  width: 100%;
+
+  @media (max-width: 767px) {
+    padding-top: 21px;
+    border-top: 1px solid #f0ebff;
+  }
+
+  @media (min-width: 768px) {
+    max-width: 222px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 317px;
+    padding: 9px 0 0;
+  }
+}
+
+.footer__copyrights {
+  width: 100%;
+  text-align: center;
+
+  @media (max-width: 767px) {
+    padding: 20px 20px 0;
+    border-top: 1px solid #f0ebff;
+  }
+}

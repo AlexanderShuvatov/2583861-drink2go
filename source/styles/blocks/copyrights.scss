@@ -1,0 +1,50 @@
+.copyrights {
+  margin: 0;
+  font-size: 12px;
+  line-height: 16px;
+  color: #bdbdbd;
+}
+
+.copyrights__link {
+  position: relative;
+  display: inline-block;
+  min-height: 16px;
+  padding-right: 16px;
+  font-size: 12px;
+  line-height: 16px;
+  text-decoration: none;
+  color: #bdbdbd;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+    width: 12px;
+    height: 16px;
+    mask-image: url("../../icons/stack.svg#htmlacademy-icon");
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: 13px 16px;
+    background-color: #bdbdbd;
+  }
+
+  &:hover,
+  &:focus {
+    color: #7859cf;
+  }
+
+  &:active {
+    color: #593cac;
+  }
+
+  &:hover::after,
+  &:focus::after {
+    background-color: #7859cf;
+  }
+
+  &:active::after {
+    background-color: #593cac;
+  }
+}

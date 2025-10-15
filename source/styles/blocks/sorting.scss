@@ -1,0 +1,33 @@
+.sorting {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.sorting__select {
+  width: 165px;
+  padding: 4px 25px 4px 10px;
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  color: #7859cf;
+  background-color: transparent;
+  background-image: url("../../icons/stack.svg#select-icon");
+  background-repeat: no-repeat;
+  background-position: center right 10px;
+  background-size: 10px 10px;
+  border: none;
+  box-sizing: border-box;
+  cursor: pointer;
+  appearance: none;
+
+  @media (min-width: 1440px) {
+    padding-top: 0;
+  }
+
+  &:hover {
+    background-color: #f0ebff;
+    border-radius: 4px;
+  }
+}

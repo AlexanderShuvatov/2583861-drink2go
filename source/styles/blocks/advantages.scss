@@ -1,0 +1,76 @@
+.advantages__container {
+  margin: 0 auto;
+  box-sizing: border-box;
+
+  @media (max-width: 767px) {
+    max-width: 320px;
+    padding: 50px 20px 28px;
+  }
+
+  @media (min-width: 768px) {
+    max-width: 768px;
+    padding: 60px 30px 100px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 1440px;
+    padding: 100px 40px 120px;
+  }
+}
+
+.advantages__subtitle {
+  margin: 0;
+  margin-bottom: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #7859cf;
+}
+
+.advantages__title {
+  margin: 0;
+  margin-bottom: 36px;
+  font-size: 24px;
+  line-height: 36px;
+  text-align: center;
+
+  @media (min-width: 768px) {
+    font-size: 42px;
+    line-height: 64px;
+    margin-bottom: 60px;
+  }
+
+  @media (min-width: 1440px) {
+    margin-bottom: 80px;
+  }
+}
+
+.advantages__list {
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+
+  @media (min-width: 768px) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px 29px;
+  }
+}
+
+.advantages__item {
+  @media (max-width: 767px) {
+    margin-bottom: 32px;
+  }
+
+  @media (min-width: 768px) {
+    max-width: 339px;
+    padding-left: 72px;
+    box-sizing: border-box;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 318px;
+    padding-left: 0;
+  }
+}

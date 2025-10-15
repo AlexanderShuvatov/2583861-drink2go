@@ -1,0 +1,98 @@
+.card {
+  padding: 36px 20px 22px;
+  text-decoration: none;
+  color: inherit;
+  background-color: #ffffff;
+  border-radius: 4px;
+
+  @media (min-width: 768px) {
+    padding: 50px 30px 30px;
+  }
+
+  &:hover,
+  &:focus {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.card__img {
+  display: block;
+  margin: 0 auto 24px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 30px;
+  }
+}
+
+.card__title {
+  margin: 0;
+  margin-bottom: 4px;
+  font-size: 18px;
+  line-height: 32px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 10px;
+    font-size: 24px;
+    line-height: 36px;
+  }
+}
+
+.card__description {
+  margin: 0;
+  margin-bottom: 18px;
+
+  @media (min-width: 768px) {
+    margin-bottom: 20px;
+  }
+}
+
+.card__price {
+  display: inline-block;
+  width: 95px;
+  margin: 0;
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 600;
+  word-wrap: break-word;
+
+  @media (min-width: 768px) {
+    width: 144px;
+  }
+
+  @media (min-width: 1440px) {
+    width: 112px;
+  }
+}
+
+.card__button {
+  position: relative;
+  max-width: 141px;
+  padding-left: 46px;
+  font-size: 14px;
+  line-height: 20px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    display: block;
+    width: 20px;
+    height: 16px;
+    background-image: url("../../icons/stack.svg#add-to-cart-icon");
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  &:not(:first-of-type) {
+    margin: 2px 0 0 98px;
+
+    @media (min-width: 768px) {
+      margin-left: 147px;
+    }
+
+    @media (min-width: 1440px) {
+      margin-left: 115px;
+    }
+  }
+}

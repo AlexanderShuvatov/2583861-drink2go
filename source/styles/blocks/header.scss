@@ -1,5 +1,131 @@
-.header {
-  background-color: #663399;
-  color: #ffffff;
-  padding: 10px 15px;
+.header__container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  box-sizing: border-box;
+
+  @media (max-width: 767px) {
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  @media (min-width: 768px) {
+    align-items: flex-start;
+    max-width: 768px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+}
+
+.header__logo {
+  display: block;
+
+  @media (max-width: 767px) {
+    margin-right: auto;
+    padding: 12px 20px;
+  }
+
+  @media (min-width: 768px) {
+    margin-right: 67px;
+    padding: 22px 0;
+  }
+
+  @media (min-width: 1440px) {
+    margin-right: 10px;
+  }
+
+  &:hover,
+  &:focus {
+    opacity: 0.7;
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 2px #4169e1;
+    border-radius: 4px;
+  }
+
+  &:active {
+    opacity: 0.4;
+  }
+}
+
+.header__logo-img {
+  display: block;
+}
+
+.header__title {
+  display: none;
+  margin: 0;
+  padding: 0;
+  max-width: 130px;
+  font-size: 12px;
+  line-height: 16px;
+
+  @media (min-width: 1440px) {
+    display: block;
+    margin-right: 148px;
+    padding: 24px 10px;
+  }
+}
+
+.header__site-navigation {
+  position: relative;
+
+  @media (max-width: 767px) {
+    width: 100%;
+    order: 4;
+  }
+
+  @media (min-width: 768px) and (max-width: 1439px) {
+    max-width: 400px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 600px;
+  }
+}
+
+.header__user-navigation {
+  @media (min-width: 768px) {
+    margin-left: auto;
+  }
+}
+
+.header__menu-button {
+  display: block;
+  min-width: 60px;
+  min-height: 60px;
+  padding: 0;
+  background-color: #ffffff;
+  background-image: url("../../icons/stack.svg#menu-open-icon");
+  background-size: 16px 12px;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 0;
+  cursor: pointer;
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+
+  &--opened {
+    background-image: url("../../icons/stack.svg#menu-close-icon");
+  }
+
+  &:active {
+    background-color: #f0ebff;
+  }
+
+  &:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 2px #4169e1;
+    border-radius: 4px;
+  }
 }

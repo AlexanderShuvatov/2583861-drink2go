@@ -1,0 +1,79 @@
+.contacts__title {
+  max-width: 280px;
+  margin: 0 auto 20px;
+  color: #7859cf;
+}
+
+.contacts__address {
+  position: relative;
+  max-width: 260px;
+  margin: 0 auto 16px;
+  padding-left: 19px;
+  font-style: normal;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 0;
+    display: block;
+    width: 13px;
+    height: 16px;
+    background-image: url("../../icons/stack.svg#location-icon");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 13px 16px;
+  }
+
+  @media (min-width: 1440px) {
+    max-width: 262px;
+  }
+}
+
+.contacts__address-link {
+  text-decoration: none;
+  color: inherit;
+
+  &:hover,
+  &:focus {
+    color: #9070ec;
+  }
+
+  &:active {
+    color: #593cac;
+  }
+}
+
+.contacts__phone {
+  position: relative;
+  display: block;
+  max-width: 280px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding-left: 19px;
+  text-decoration: none;
+  color: #333333;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 0;
+    display: block;
+    width: 13px;
+    height: 16px;
+    background-image: url("../../icons/stack.svg#phone-icon");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 13px 16px;
+  }
+
+  &:hover,
+  &:focus {
+    color: #9070ec;
+  }
+
+  &:active {
+    color: #593cac;
+  }
+}

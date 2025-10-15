@@ -1,17 +1,421 @@
 <!DOCTYPE html>
 <html class="page" lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <title>Название проекта</title>
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link rel="preload" href="#" type="font/woff2" as="font">
-    <link rel="stylesheet" href="styles/styles.css">
-    <script src="scripts/index.js" defer></script>
-  </head>
-  <body class="page__body">
-    <header class="header">Шапка</header>
-    <main>
-      <h1>Страница для старта</h1>
-    </main>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Drink2Go — интернет-магазин кофейных напитков</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Drink2Go — это интернет-магазин по продаже кофейных напитков. Удобная сортировка по странам произрастания зерна и концентрации молока поможет выбрать идеальный напиток. Количество позиций для заказа не ограничено.">
+  <link rel="preload" href="fonts/montserrat-regular.woff2" type="font/woff2" as="font" crossorigin="anonymous">
+  <link rel="preload" href="fonts/montserrat-semibold.woff2" type="font/woff2" as="font" crossorigin="anonymous">
+  <link rel="preload" href="fonts/montserrat-bold.woff2" type="font/woff2" as="font" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="vendor/nouislider/nouislider.min.js" defer></script>
+  <script src="scripts/index.js" type="module"></script>
+</head>
+
+<body class="page__body">
+  <header class="header">
+    <div class="header__container">
+      <a class="header__logo" href="index.html">
+        <picture>
+          <source type="image/svg+xml" media="(min-width: 1440px)" srcset="images/logo-drink2go-full.svg" width="170" height="36">
+          <source type="image/svg+xml" media="(min-width: 768px)" srcset="images/logo-drink2go.svg" width="82" height="36">
+          <img class="header__logo-img" src="images/logo-drink2go-mini.svg" width="32" height="36" alt="Логотип магазина Drink2Go">
+        </picture>
+      </a>
+      <p class="header__title">Интернет-магазин кофейных напитков</p>
+      <nav class="header__site-navigation site-navigation">
+        <ul class="site-navigation__list">
+          <li class="site-navigation__item">
+            <a class="site-navigation__link site-navigation__link--active" href="index.html">Главная</a>
+          </li>
+          <li class="site-navigation__item">
+            <a class="site-navigation__link" href="#">Каталог</a>
+          </li>
+          <li class="site-navigation__item">
+            <a class="site-navigation__link" href="#">Доставка</a>
+          </li>
+          <li class="site-navigation__item">
+            <a class="site-navigation__link" href="#">О нас</a>
+          </li>
+        </ul>
+      </nav>
+      <nav class="header__user-navigation user-navigation">
+        <ul class="user-navigation__list">
+          <li class="user-navigation__item">
+            <a class="user-navigation__link user-navigation__link--account" href="#">
+              <span class="user-navigation__caption">Войти</span>
+            </a>
+          </li>
+          <li class="user-navigation__item">
+            <a class="user-navigation__link user-navigation__link--basket" href="#">
+              <span class="user-navigation__caption">Корзина</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <button class="header__menu-button" type="button"><span class="visually-hidden">Открыть меню</span></button>
+    </div>
+  </header>
+  <main>
+    <h1 class="visually-hidden">Интернет-магазин кофейных напитков "Drink2Go"</h1>
+    <section class="slider">
+      <div class="slider__container">
+        <h2 class="visually-hidden">Новинки кофейных напитков</h2>
+        <button class="slider__button slider__button--previous" type="button" disabled>
+          <span class="visually-hidden">Предыдущий слайд</span>
+        </button>
+        <ol class="slider__list">
+          <li class="slider__item preview preview--first preview--opened">
+            <div class="preview__container">
+              <div class="preview__picture">
+                <picture>
+                  <source width="600" height="600" type="image/webp" media="(min-width: 1440px)" srcset="images/decaf-flat-white-slider-image@1x.webp 1x, images/decaf-flat-white-slider-image@2x.webp 2x">
+                  <source width="476" height="476" type="image/webp" media="(min-width: 768px)" srcset="images/decaf-flat-white-slider-image@1x.webp 1x, images/decaf-flat-white-slider-image@2x.webp 2x">
+                  <source width="280" height="280" type="image/webp" srcset="images/decaf-flat-white-slider-image@1x.webp 1x, images/decaf-flat-white-slider-image@2x.webp 2x">
+                  <source width="600" height="600" type="image/png" media="(min-width: 1440px)" srcset="images/decaf-flat-white-slider-image@1x.png 1x, images/decaf-flat-white-slider-image@2x.png 2x">
+                  <source width="476" height="476" type="image/png" media="(min-width: 768px)" srcset="images/decaf-flat-white-slider-image@1x.png 1x, images/decaf-flat-white-slider-image@2x.png 2x">
+                  <img class="preview__photo" width="280" height="280" src="images/decaf-flat-white-slider-image@1x.png" srcset="images/decaf-flat-white-slider-image@2x.png 2x" alt="Изображение банки Декаф Флэт Уайт">
+                </picture>
+              </div>
+              <span class="preview__new-badge">Новинка!</span>
+              <h3 class="preview__title">Декаф Флэт Уайт</h3>
+              <p class="preview__text">Свежесваренный кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком — то, что нужно для расслабления после тяжёлого рабочего дня</p>
+              <div class="preview__wrapper">
+                <p class="preview__old-price">295₽</p>
+                <p class="preview__price">225₽</p>
+                <button class="preview__button button button--primary" type="button">Заказать</button>
+              </div>
+            </div>
+          </li>
+          <li class="slider__item preview preview--second">
+            <div class="preview__container">
+              <div class="preview__picture">
+                <picture>
+                  <source width="600" height="600" type="image/webp" media="(min-width: 1440px)" srcset="images/lavender-slider-image@1x.webp 1x, images/lavender-slider-image@2x.webp 2x">
+                  <source width="476" height="476" type="image/webp" media="(min-width: 768px)" srcset="images/lavender-slider-image@1x.webp 1x, images/lavender-slider-image@2x.webp 2x">
+                  <source width="280" height="280" type="image/webp" srcset="images/lavender-slider-image@1x.webp 1x, images/lavender-slider-image@2x.webp 2x">
+                  <source width="600" height="600" type="image/png" media="(min-width: 1440px)" srcset="images/lavender-slider-image@1x.png 1x, images/lavender-slider-image@2x.png 2x">
+                  <source width="476" height="476" type="image/png" media="(min-width: 768px)" srcset="images/lavender-slider-image@1x.png 1x, images/lavender-slider-image@2x.png 2x">
+                  <img class="preview__photo" width="280" height="280" src="images/lavender-slider-image@1x.png" srcset="images/lavender-slider-image@2x.png 2x" alt="Изображение банки Лавандовый Латте">
+                </picture>
+              </div>
+              <span class="preview__new-badge">Новинка!</span>
+              <h3 class="preview__title">Лавандовый Латте</h3>
+              <p class="preview__text">Невероятное сочетание перуанской высокогорной арабики с молоком ламы и лавандовым сиропом унесёт вас прямо на вершину Радужных гор</p>
+              <div class="preview__wrapper">
+                <p class="preview__old-price">285₽</p>
+                <p class="preview__price">265₽</p>
+                <button class="preview__button button button--primary" type="button">Заказать</button>
+              </div>
+            </div>
+          </li>
+          <li class="slider__item preview preview--third">
+            <div class="preview__container">
+              <div class="preview__picture">
+                <picture>
+                  <source width="600" height="600" type="image/webp" media="(min-width: 1440px)" srcset="images/espresso-slider-image@1x.webp 1x, images/espresso-slider-image@2x.webp 2x">
+                  <source width="476" height="476" type="image/webp" media="(min-width: 768px)" srcset="images/espresso-slider-image@1x.webp 1x, images/espresso-slider-image@2x.webp 2x">
+                  <source width="280" height="280" type="image/webp" srcset="images/espresso-slider-image@1x.webp 1x, images/espresso-slider-image@2x.webp 2x">
+                  <source width="600" height="600" type="image/png" media="(min-width: 1440px)" srcset="images/espresso-slider-image@1x.png 1x, images/espresso-slider-image@2x.png 2x">
+                  <source width="476" height="476" type="image/png" media="(min-width: 768px)" srcset="images/espresso-slider-image@1x.png 1x, images/espresso-slider-image@2x.png 2x">
+                  <img class="preview__photo" width="280" height="280" src="images/espresso-slider-image@1x.png" srcset="images/espresso-slider-image@2x.png 2x" alt="Изображение банки Тройной Эспрессо">
+                </picture>
+              </div>
+              <span class="preview__new-badge">Новинка!</span>
+              <h3 class="preview__title">Тройной Эспрессо</h3>
+              <p class="preview__text">Мощнее укола адреналина, чернее самой тёмной ночи, этот тройной эспрессо из Колумбии покажет вам, что такое настоящая бодрость</p>
+              <div class="preview__wrapper">
+                <p class="preview__old-price">395₽</p>
+                <p class="preview__price">375₽</p>
+                <button class="preview__button button button--primary" type="button">Заказать</button>
+              </div>
+            </div>
+          </li>
+        </ol>
+        <button class="slider__button slider__button--next" type="button">
+          <span class="visually-hidden">Следующий слайд</span>
+        </button>
+        <div class="slider__steps">
+          <button class="slider__step-button slider__step-button--first slider__step-button--active" type="button">
+            <span class="visually-hidden">Слайд 1</span>
+          </button>
+          <button class="slider__step-button slider__step-button--second" type="button">
+            <span class="visually-hidden">Слайд 2</span>
+          </button>
+          <button class="slider__step-button slider__step-button--third" type="button">
+            <span class="visually-hidden">Слайд 3</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="advantages">
+      <div class="advantages__container">
+        <h4 class="advantages__subtitle">Преимущества</h4>
+        <h2 class="advantages__title">Главные причины выбрать Drink2Go</h2>
+        <ul class="advantages__list">
+          <li class="advantages__item advantage advantage--speed">
+            <h3 class="advantage__title">Скорость</h3>
+            <p class="advantage__description">Готовый напиток всегда под рукой — просто открой банку</p>
+          </li>
+          <li class="advantages__item advantage advantage--fit">
+            <h3 class="advantage__title">Удобство</h3>
+            <p class="advantage__description">Легко помещается и в карман, и&nbsp;в&nbsp;маленькую сумочку</p>
+          </li>
+          <li class="advantages__item advantage advantage--energy">
+            <h3 class="advantage__title">Бодрость</h3>
+            <p class="advantage__description">Сбалансированная доза кофеина даст мощный заряд энергии</p>
+          </li>
+          <li class="advantages__item advantage advantage--eco">
+            <h3 class="advantage__title">Экологичность</h3>
+            <p class="advantage__description">Вся упаковка сделана из&nbsp;перерабатываемых материалов</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="catalog">
+      <div class="catalog__container">
+        <h4 class="catalog__subtitle">Каталог</h4>
+        <h2 class="catalog__title">Каталог кофейных напитков</h2>
+        <aside class="catalog__filter">
+          <h3 class="visually-hidden">Фильтрация кофейных напитков</h3>
+          <form class="catalog__form form" action="https://echo.htmlacademy.ru" method="POST">
+            <fieldset class="form__fieldset">
+              <legend class="form__fieldset-legend">Цена</legend>
+              <div class="form__price-slider nouislider"></div>
+              <label class="form__price-input-label">
+                <span class="visually-hidden">Минимальная цена</span>
+                <input class="form__price-input form__price-input--min" type="number" name="Минимальная цена" placeholder="0">
+              </label>
+              <span class="form__price-input-divider"></span>
+              <label class="form__price-input-label">
+                <span class="visually-hidden">Максимальная цена</span>
+                <input class="form__price-input form__price-input--max" type="number" name="Максимальная цена" value="900">
+              </label>
+            </fieldset>
+            <fieldset class="form__fieldset">
+              <legend class="form__fieldset-legend">Наличие молока</legend>
+              <label class="form__radio-label">
+                <input class="form__radio-input visually-hidden" type="radio" name="Наличие молока" value="Неважно" checked>Неважно
+                <span class="form__radio-mark"></span>
+              </label>
+              <label class="form__radio-label">
+                <input class="form__radio-input visually-hidden" type="radio" name="Наличие молока" value="Только животное">Только животное
+                <span class="form__radio-mark"></span>
+              </label>
+              <label class="form__radio-label">
+                <input class="form__radio-input visually-hidden" type="radio" name="Наличие молока" value="Только растительное">Только растительное
+                <span class="form__radio-mark"></span>
+              </label>
+              <label class="form__radio-label">
+                <input class="form__radio-input visually-hidden" type="radio" name="Наличие молока" value="Без молока" disabled>Без молока
+                <span class="form__radio-mark"></span>
+              </label>
+            </fieldset>
+            <fieldset class="form__fieldset">
+              <legend class="form__fieldset-legend">Страна произрастания</legend>
+              <label class="form__checkbox-label">
+                <input class="form__checkbox-input visually-hidden" type="checkbox" name="Страна произрастания" value="Бразилия" checked>Бразилия
+                <span class="form__checkbox-toggle"></span>
+              </label>
+              <label class="form__checkbox-label">
+                <input class="form__checkbox-input visually-hidden" type="checkbox" name="Страна произрастания" value="Эфиопия">Эфиопия
+                <span class="form__checkbox-toggle"></span>
+              </label>
+              <label class="form__checkbox-label">
+                <input class="form__checkbox-input visually-hidden" type="checkbox" name="Страна произрастания" value="Колумбия">Колумбия
+                <span class="form__checkbox-toggle"></span>
+              </label>
+              <label class="form__checkbox-label">
+                <input class="form__checkbox-input visually-hidden" type="checkbox" name="Страна произрастания" value="Коста-Рика">Коста-Рика
+                <span class="form__checkbox-toggle"></span>
+              </label>
+              <label class="form__checkbox-label">
+                <input class="form__checkbox-input visually-hidden" type="checkbox" name="Страна произрастания" value="Перу" disabled>Перу
+                <span class="form__checkbox-toggle"></span>
+              </label>
+            </fieldset>
+            <div>
+              <button class="form__button button button--primary" type="submit">Применить</button>
+              <button class="form__button button button--secondary" type="reset">Сбросить</button>
+            </div>
+          </form>
+        </aside>
+        <div class="catalog__sorting-container">
+          <label class="catalog__sorting sorting" for="sort">Сортировка:</label>
+          <select class="sorting__select" name="sorting" id="sort">
+            <option value="value1">по умолчанию</option>
+          </select>
+        </div>
+        <ul class="catalog__list">
+          <li class="catalog__item card" tabindex="0">
+            <picture>
+              <source width="130" height="188" type="image/webp" srcset="images/coffee-can-1@1x.webp 1x, images/coffee-can-1@2x.webp 2x">
+              <img class="card__img" width="130" height="188" src="images/coffee-can-1@1x.png" srcset="images/coffee-can-1@2x.png 2x" alt="Изображение банки Декаф Флэт Уайт">
+            </picture>
+            <h3 class="card__title">Декаф Флэт Уайт</h3>
+            <p class="card__description">Кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком</p>
+            <p class="card__price">225₽</p>
+            <button class="card__button button button--primary" type="button">В корзину</button>
+          </li>
+          <li class="catalog__item card" tabindex="0">
+            <picture>
+              <source width="130" height="188" type="image/webp" srcset="images/coffee-can-2@1x.webp 1x, images/coffee-can-2@2x.webp 2x">
+              <img class="card__img" width="130" height="188" src="images/coffee-can-2@1x.png" srcset="images/coffee-can-2@2x.png 2x" alt="Изображение банки Декаф Флэт Уайт">
+            </picture>
+            <h3 class="card__title">Декаф Флэт Уайт</h3>
+            <p class="card__description">Кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком</p>
+            <p class="card__price">225₽</p>
+            <button class="card__button button button--primary" type="button">В корзину</button>
+          </li>
+          <li class="catalog__item card" tabindex="0">
+            <picture>
+              <source width="130" height="188" type="image/webp" srcset="images/coffee-can-3@1x.webp 1x, images/coffee-can-3@2x.webp 2x">
+              <img class="card__img" width="130" height="188" src="images/coffee-can-3@1x.png" srcset="images/coffee-can-3@2x.png 2x" alt="Изображение банки Декаф Флэт Уайт">
+            </picture>
+            <h3 class="card__title">Декаф Флэт Уайт</h3>
+            <p class="card__description">Кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком</p>
+            <p class="card__price">225₽</p>
+            <button class="card__button button button--primary" type="button">В корзину</button>
+          </li>
+          <li class="catalog__item card" tabindex="0">
+            <picture>
+              <source width="130" height="188" type="image/webp" srcset="images/coffee-can-4@1x.webp 1x, images/coffee-can-4@2x.webp 2x">
+              <img class="card__img" width="130" height="188" src="images/coffee-can-4@1x.png" srcset="images/coffee-can-4@2x.png 2x" alt="Изображение банки Декаф Флэт Уайт">
+            </picture>
+            <h3 class="card__title">Декаф Флэт Уайт</h3>
+            <p class="card__description">Кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком</p>
+            <p class="card__price">225₽</p>
+            <button class="card__button button button--primary" type="button">В корзину</button>
+          </li>
+          <li class="catalog__item card" tabindex="0">
+            <picture>
+              <source width="130" height="188" type="image/webp" srcset="images/coffee-can-5@1x.webp 1x, images/coffee-can-5@2x.webp 2x">
+              <img class="card__img" width="130" height="188" src="images/coffee-can-5@1x.png" srcset="images/coffee-can-5@2x.png 2x" alt="Изображение банки Декаф Флэт Уайт">
+            </picture>
+            <h3 class="card__title">Декаф Флэт Уайт</h3>
+            <p class="card__description">Кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком</p>
+            <p class="card__price">225₽</p>
+            <button class="card__button button button--primary" type="button">В корзину</button>
+          </li>
+          <li class="catalog__item card" tabindex="0">
+            <picture>
+              <source width="130" height="188" type="image/webp" srcset="images/coffee-can-6@1x.webp 1x, images/coffee-can-6@2x.webp 2x">
+              <img class="card__img" width="130" height="188" src="images/coffee-can-6@1x.png" srcset="images/coffee-can-6@2x.png 2x" alt="Изображение банки Декаф Флэт Уайт">
+            </picture>
+            <h3 class="card__title">Декаф Флэт Уайт</h3>
+            <p class="card__description">Кофе без кофеина из Эфиопии с&nbsp;натуральным фермерским молоком</p>
+            <p class="card__price">225₽</p>
+            <button class="card__button button button--primary" type="button">В корзину</button>
+          </li>
+        </ul>
+        <ul class="catalog__pagination pagination">
+          <li class="pagination__item pagination__item--previous">
+            <button class="pagination__button pagination__button--previous" type="button">
+              <span class="pagination__previous">Назад</span>
+            </button>
+          </li>
+          <li class="pagination__item">
+            <button class="pagination__button" type="button">1</button>
+          </li>
+          <li class="pagination__item">
+            <button class="pagination__button pagination__button--active" type="button">2</button>
+          </li>
+          <li class="pagination__item">
+            <button class="pagination__button" type="button">3</button>
+          </li>
+          <li class="pagination__item pagination__item--next">
+            <button class="pagination__button pagination__button--next" type="button">
+              <span class="pagination__next">Вперёд</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="location">
+      <h2 class="visually-hidden">Месторасположение магазина</h2>
+      <picture>
+        <source width="1440" height="540" type="image/webp" media="(min-width: 1440px)" srcset="images/map-desktop@1x.webp 1x, images/map-desktop@2x.webp 2x">
+        <source width="768" height="480" type="image/webp" media="(min-width: 768px)" srcset="images/map-tablet@1x.webp 1x, images/map-tablet@2x.webp 2x">
+        <source width="320" height="420" type="image/webp" srcset="images/map-mobile@1x.webp 1x, images/map-mobile@2x.webp 2x">
+        <source width="1440" height="540" type="image/jpeg" media="(min-width: 1440px)" srcset="images/map-desktop@1x.jpg@1x.jpg 1x, images/map-desktop@2x.jpg 2x">
+        <source width="768" height="480" type="image/jpeg" media="(min-width: 768px)" srcset="images/map-tablet@1x.jpg 1x, images/map-tablet@2x.jpg 2x">
+        <img class="location__map" width="320" height="420" src="images/map-mobile@1x.jpg" srcset="images/map-mobile@2x.jpg 2x" alt="Карта с месторасположением магазина Drink2Go">
+      </picture>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__wrapper">
+        <a class="footer__logo" href="index.html">
+          <picture>
+            <source type="image/svg+xml" media="(min-width: 768px)" srcset="images/logo-drink2go-full.svg" width="170" height="36">
+            <img class="footer__logo-img" src="images/logo-drink2go.svg" width="82" height="36" alt="Логотип магазина Drink2Go">
+          </picture>
+        </a>
+        <p class="footer__title">Интернет-магазин кофейных напитков</p>
+        <ul class="footer__socials socials">
+          <li class="socials__item">
+            <a class="socials__link socials__link--vk" href="#">
+              <span class="visually-hidden">Vkontakte</span>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a class="socials__link socials__link--pinterest" href="#">
+              <span class="visually-hidden">Pinterest</span>
+            </a>
+          </li>
+          <li class="socials__item">
+            <a class="socials__link socials__link--ok" href="#">
+              <span class="visually-hidden">Odnoklassniki</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <nav class="footer__navigation shop-navigation">
+        <h4 class="shop-navigation__subtitle">Интернет-магазин</h4>
+        <ul class="shop-navigation__list">
+          <li class="shop-navigation__item">
+            <a class="shop-navigation__link" href="#">Каталог</a>
+          </li>
+          <li class="shop-navigation__item">
+            <a class="shop-navigation__link" href="#">Доставка</a>
+          </li>
+          <li class="shop-navigation__item">
+            <a class="shop-navigation__link" href="#">Способы оплаты</a>
+          </li>
+          <li class="shop-navigation__item">
+            <a class="shop-navigation__link" href="#">О нас</a>
+          </li>
+        </ul>
+      </nav>
+      <nav class="footer__navigation media-navigation">
+        <h4 class="media-navigation__subtitle">Медиа</h4>
+        <ul class="media-navigation__list">
+          <li class="media-navigation__item">
+            <a class="media-navigation__link" href="#">Блог</a>
+          </li>
+          <li class="media-navigation__item">
+            <a class="media-navigation__link" href="#">Информация для СМИ</a>
+          </li>
+          <li class="media-navigation__item">
+            <a class="media-navigation__link" href="#">Правовая информация</a>
+          </li>
+        </ul>
+      </nav>
+      <section class="footer__contacts contacts">
+        <h4 class="contacts__title">Контакты</h4>
+        <address class="contacts__address">
+          <a class="contacts__address-link" href="https://maps.app.goo.gl/KhMUdccrRdMDPaDp9">Санкт-Петербург, набережная реки Карповки, дом 5</a>
+        </address>
+        <a class="contacts__phone" href="tel:+79999999999">+7 (999) 999-99-99</a>
+      </section>
+      <p class="footer__copyrights copyrights">Разработано в
+        <a class="copyrights__link" href="https://htmlacademy.ru/intensive/adaptive">HTML Academy</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
 </html>
